@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детали мероприятия</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+    <nav class="dashboard-nav organizer-nav">
+        <div class="nav-container">
+            <h2>КТК - Детали мероприятия</h2>
+            <ul>
+                <li><a href="dashboard.html">Мероприятия</a></li>
+                <li><a href="create-event.html">Создать событие</a></li>
+                <li><a href="profile.html">Профиль</a></li>
+                <li><a href="#" onclick="logout()">Выход</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div id="event-details">
+            <!-- Данные загрузятся из JavaScript -->
+        </div>
+
+        <div class="participants-section">
+            <h2>📋 Записавшиеся студенты</h2>
+            <div id="participants-list">
+                <!-- Список загрузится из JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <script src="../../js/organizer.js"></script>
+</body>
+</html>

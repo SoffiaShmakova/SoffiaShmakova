@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - КТК</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h2>Добро пожаловать!</h2>
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="showLogin()">Вход</button>
+                <button class="tab-btn" onclick="showRegister()">Регистрация</button>
+            </div>
+            
+            <form id="login-form" class="auth-form active">
+                <div class="form-group">
+                    <label>Электронная почта</label>
+                    <input type="email" id="login-email" placeholder="Введите email" required>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" id="login-password" placeholder="Введите пароль" required>
+                </div>
+                <button type="submit" class="btn-auth">Войти</button>
+            </form>
+
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label>ФИО</label>
+                    <input type="text" id="reg-name" placeholder="Введите ФИО" required>
+                </div>
+                <div class="form-group">
+                    <label>Электронная почта</label>
+                    <input type="email" id="reg-email" placeholder="Введите email" required>
+                </div>
+                <div class="form-group">
+                    <label>Группа</label>
+                    <input type="text" id="reg-group" placeholder="Например: ИС-101" required>
+                </div>
+                <div class="form-group">
+                    <label>Кто вы?</label>
+                    <select id="reg-role" required>
+                        <option value="">Выберите роль</option>
+                        <option value="student">Студент</option>
+                        <option value="organizer">Преподаватель/Организатор</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" id="reg-password" placeholder="Придумайте пароль" required>
+                </div>
+                <button type="submit" class="btn-auth">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

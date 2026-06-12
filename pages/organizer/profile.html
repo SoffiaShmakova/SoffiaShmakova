@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль организатора</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+    <nav class="dashboard-nav organizer-nav">
+        <div class="nav-container">
+            <h2>КТК - Панель организатора</h2>
+            <ul>
+                <li><a href="dashboard.html">Мероприятия</a></li>
+                <li><a href="create-event.html">Создать событие</a></li>
+                <li><a href="profile.html" class="active">Профиль</a></li>
+                <li><a href="#" onclick="logout()">Выход</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div class="profile-container">
+            <h1>Профиль организатора</h1>
+            
+            <div class="profile-card" id="organizer-profile-info">
+                <!-- Информация загрузится из JavaScript -->
+            </div>
+        </div>
+    </main>
+
+    <script src="../../js/organizer.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль - Студент</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+<body>
+    <nav class="dashboard-nav">
+        <div class="nav-container">
+            <h2>КТК Мероприятия</h2>
+            <ul>
+                <li><a href="dashboard.html">Главная</a></li>
+                <li><a href="profile.html" class="active">Мой профиль</a></li>
+                <li><a href="#" onclick="logout()">Выход</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="dashboard-main">
+        <div class="profile-container">
+            <h1>Мой профиль</h1>
+            
+            <div class="profile-card" id="profile-info">
+                <!-- Информация загрузится из JavaScript -->
+            </div>
+
+            <div class="my-events">
+                <h2>📋 Мои мероприятия</h2>
+                <div id="my-events-list">
+                    <!-- Список мероприятий загрузится из JavaScript -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../../js/student.js"></script>
+</body>
+</html>
